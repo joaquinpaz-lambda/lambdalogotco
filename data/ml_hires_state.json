@@ -1,1036 +1,1025 @@
 {
   "capitalone.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "amazon.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "nvidia.com": {
-    "count": 49,
-    "week_of": "2026-12-14",
+    "count": 52,
+    "week_of": "2026-12-21",
     "job_keys": [
+      "phd research scientist, fundamental generative ai - new college grad\u00a02026",
+      "senior ai infrastructure engineer - eda infrastructure",
+      "partner manager, ai infrastructure ecosystem",
+      "senior ai infrastructure engineer - eda infrastructure",
+      "principal system software engineer - cuda driver",
+      "senior performance engineer - llm inference frameworks",
+      "research scientist, optics and photonics - phd new college grad 2027",
+      "research scientist, optics and photonics - phd new college grad 2027",
+      "partner manager, ai infrastructure ecosystem",
+      "senior deep learning computer architect",
+      "senior ai and llm solutions software engineer",
+      "senior systems software engineer, cuda driver - multi-node and memory model",
+      "research scientist, robotics research - phd new college grad 2027",
+      "engineering manager, llm performance",
+      "cuda distribution technical product manager",
+      "ai compiler intern, cuda tile ir - summer 2027",
+      "senior systems software engineer, cuda driver - multi-node and memory model",
+      "senior software engineer, machine learning",
+      "senior deep learning computer architect",
+      "senior software engineer, machine learning",
+      "senior ai engineer, auto- ontology",
+      "senior ai engineer, auto- ontology",
+      "engineering manager, llm performance",
+      "llm reinforcement learning framework intern - 2027",
+      "senior systems software engineer, cuda driver - multi-node and memory model",
+      "research scientist, llm and foundation model - phd new college grad 2027",
+      "senior research scientist - autonomous vehicles",
+      "research scientist, robotics research - phd new college grad 2027",
+      "senior ai engineer, auto- ontology",
+      "cuda distribution technical product manager",
+      "senior research scientist, data-driven ai for robotics",
+      "senior ai engineer, forward deployed engineering",
+      "research scientist, robotics research -  phd new college grad 2027",
+      "senior ai engineer, auto- ontology",
+      "senior research scientist, data-driven ai for robotics",
+      "research scientist, llm and foundation model - phd new college grad 2027",
+      "senior ai engineer, auto- ontology",
+      "research scientist, robotics research -  phd new college grad 2027",
+      "senior solutions architect, higher education and research - open models and llm",
+      "research scientist, autonomous systems and physical ai research - phd new college grad 2027",
+      "senior software engineer, dgx cloud ai infrastructure",
+      "senior research scientist, llm and foundation models",
+      "senior research scientist, embodied and agentic ai",
+      "developer advocate \u2013 reinforcement learning",
+      "research scientist, autonomous systems and physical ai research - phd new college grad 2027",
+      "cuda python technical product manager",
+      "developer advocate \u2013 reinforcement learning",
+      "senior research scientist, llm and foundation models",
+      "cuda python technical product manager",
+      "senior research scientist, embodied and agentic ai",
       "khai agentic ai platform intern-2027",
-      "senior software engineer, ai infrastructure",
-      "senior applied research scientist \u2013 computational geometry and meshing",
-      "performance engineering intern, deep learning and hpc - 2027",
-      "relational foundation model engineer, modern data stack",
-      "senior applied research scientist \u2013 computational geometry and meshing",
-      "relational foundation model engineer, modern data stack",
-      "senior technical support lead - ethernet and ai infrastructure",
-      "relational foundation model engineer, modern data stack",
-      "senior hpc support engineer - ethernet and ai infrastructure",
-      "lead principal engineer, enterprise agentic ai platform",
-      "engineering manager, deep learning inference",
-      "senior technical support lead - ethernet and ai infrastructure",
-      "senior applied research scientist \u2013 computational geometry and meshing",
-      "senior machine learning engineer - physical ai and synthetic data",
-      "senior machine learning engineer - physical ai and synthetic data",
-      "senior machine learning engineer - humanoid robotics",
-      "research scientist, advanced packaging - phd new college grad 2027",
-      "senior applied quantum research scientist",
-      "research scientist, advanced packaging - phd new college grad 2027",
-      "senior applied research scientist \u2013 ai native numerical methods",
-      "engineering manager, deep learning inference",
-      "engineering manager, deep learning inference",
-      "lead principal engineer, enterprise agentic ai platform",
-      "deep learning performance intern - 2027",
-      "principal partner enablement product manager, ai infrastructure",
-      "deep learning algorithm engineering intern - 2027",
-      "hardware architect, deep learning gpu and system",
-      "engineering manager, deep learning inference",
-      "deep learning algorithm engineering intern - 2027",
-      "senior machine learning engineer - humanoid robotics",
-      "senior applied quantum research scientist",
-      "deep learning computer architect - new college grad 2027",
-      "research intern - deep learning",
-      "deep learning computer architect - new college grad 2027",
-      "senior applied quantum research scientist",
-      "senior deep learning performance engineer - training at scale",
-      "senior dl compiler engineer -cuda tile",
-      "machine learning engineer, ai safety",
-      "machine learning systems engineer, networking",
-      "principal partner enablement product manager, ai infrastructure",
-      "machine learning engineer, ai safety",
-      "senior deep learning performance engineer - training at scale",
-      "machine learning engineer, ai safety",
-      "senior data scientist, data quality and ai evaluation",
-      "machine learning systems engineer, networking",
-      "research scientist - nemotron india",
-      "senior data scientist, data quality and ai evaluation",
-      "principal engineer, cuda umd - gpu kernel scheduling"
+      "khai agentic ai platform intern-2027"
     ]
   },
   "oracle.com": {
-    "count": 15,
-    "week_of": "2026-12-14",
+    "count": 3,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "principal applied scientist",
-      "senior principal data scientist",
-      "technical program manager \u2014 ai infrastructure",
-      "senior principal data scientist",
-      "intern conversion - applied scientist",
-      "ai engineer - hyderabad",
-      "intern conversion - applied scientist",
-      "technical program manager  \u2014  ai infrastructure",
-      "lead principal applied scientist (remote)",
-      "lead principal applied scientist (remote)",
-      "distinguished cloud architect, ai infrastructure pursuits",
-      "lead principal applied scientist",
-      "senior machine learning engineer",
-      "lead principal ai systems engineer (oci/ai infrastructure)",
-      "lead principal applied scientist - robotics"
+      "senior/principal applied scientist",
+      "product manager architect (oci/genai)",
+      "principal data scientist"
     ]
   },
   "disney.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "microsoft.com": {
-    "count": 17,
-    "week_of": "2026-12-14",
+    "count": 30,
+    "week_of": "2026-12-21",
     "job_keys": [
+      "sales excellence lead, cloud and ai platform",
+      "sales excellence lead, cloud and ai platform",
+      "digital solution engineer - cloud & ai infrastructure",
+      "principal applied scientist",
       "principal data scientist",
-      "applied scientist 2",
-      "research intern - compiler and runtime optimization of llm inference",
-      "senior/principal applied scientist",
-      "principal applied scientist - cto office",
-      "reinforcement learning environments",
-      "principal product manager - m365 copilot llm platform",
-      "principal technical program manager, ai infrastructure",
+      "sales excellence lead, cloud and ai platform",
+      "principal machine learning engineer",
+      "sales excellence lead, cloud and ai platform",
+      "research intern - machine learning and statistics",
+      "data scientist, forward deployed engineering",
+      "cambridge research intern - systems for efficient llm inference",
+      "azure ai platform- embedded product engineer",
+      "principal applied scientist",
+      "applied scientist intern - ai agent safety",
+      "sr. sales excellence manager, cloud and ai platform (caip)",
+      "principal technical program manager - ai infrastructure, security",
+      "research intern - ai agents, llm efficiency & gpu optimization",
+      "sr. sales excellence manager, cloud and ai platform (caip)",
+      "applied scientist intern - spoken-language text generation",
+      "applied scientist intern - conversational agents",
+      "principal applied scientist",
+      "data scientist, forward deployed engineering",
+      "senior data scientist - fde",
+      "sr. sales excellence manager, cloud and ai platform (caip)",
+      "data scientist, forward deployed engineering",
+      "applied scientist intern - robust multi-person detection",
+      "applied scientist ii - coreai (speech and translation)",
+      "senior applied scientist - coreai foundry observability",
       "senior applied scientist",
-      "senior technical program manager, ai infrastructure",
-      "research scientist - economist",
-      "principal data scientist - coreai",
-      "senior software engineer - ai infrastructure, system software",
-      "senior software engineer - ai infrastructure, system software",
-      "data and applied scientist",
-      "applied scientist",
-      "senior applied scientist"
+      "senior data scientist - fde"
     ]
   },
   "lilly.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "uber.com": {
-    "count": 9,
-    "week_of": "2026-12-14",
+    "count": 7,
+    "week_of": "2026-12-21",
     "job_keys": [
+      "staff engineer - machine learning",
+      "machine learning engineer ii",
+      "sr applied scientist",
       "sr machine learning engineer",
       "sr machine learning engineer",
-      "staff machine learning engineer - freight mobility marketplace",
-      "staff machine learning engineer - freight mobility marketplace",
-      "staff machine learning engineer - freight mobility marketplace",
-      "staff machine learning engineer- delivery search",
-      "staff machine learning engineer- delivery search",
-      "staff machine learning engineer- delivery search",
-      "machine learning engineer i - semantics, av labs"
+      "sr machine learning engineer",
+      "sr machine learning engineer"
     ]
   },
   "jhu.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "thermofisher.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "ford.com": {
     "count": 2,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": [
-      "senior ai engineer",
-      "senior data scientist \u2013 go-to-market advanced analytics (yield management)"
+      "cybersecurity ai engineer",
+      "ai engineer"
     ]
   },
   "merck.com": {
-    "count": 5,
-    "week_of": "2026-12-14",
+    "count": 9,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "sr. ml research engineer, foundation models",
-      "sr. ml research engineer, foundation models",
-      "data scientist - genai developer",
-      "intern \u2013 hbo ai/machine learning or bachelor ict ai \u2013 qa packaging",
-      "data scientist"
+      "associate specialist - ai engineer, agentic products-fde",
+      "associate specialist, - ai engineer agentic products-fde",
+      "associate specialist, data science - ai engineer, agentic products - fde",
+      "specialist, data science - ai engineer agentic products - fde",
+      "associate specialist, ai engineer agentic products-fde",
+      "associate research scientist (wda)",
+      "senior specialist, data science (ai/ml spatial omics & digital pathology), quantitative biosciences",
+      "junior data scientist, computer vision",
+      "artificial intelligence/machine learning (ai/ml) capability engineering team lead"
     ]
   },
   "tamu.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "northropgrumman.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "jpmorganchase.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "meta.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "target.com": {
-    "count": 6,
-    "week_of": "2026-12-14",
+    "count": 5,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "lead forward deployed engineer (fde) - ai platforms (ml, llms, apis, ml ops)(remote or hybrid)",
-      "machine learning engineer",
-      "data scientist-1",
-      "sr applied data scientist - ent forecasting engine (time series forecasting, applied ml)",
-      "data scientist",
-      "senior data scientist ii"
+      "lead data scientist - supply chain network planning design (applied ml)",
+      "lead ai engineer - advanced ai (gen ai, agentic workflows, ml ops)(remote or hybrid)",
+      "sr. data scientist-merch",
+      "sr. data scientist-merch",
+      "sr. ai engineer- martech"
     ]
   },
   "stanford.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "duke.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "morganstanley.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "moodys.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "unitedhealthgroup.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "jnj.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "pfizer.com": {
-    "count": 1,
-    "week_of": "2026-12-14",
+    "count": 5,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "translational ai engineer"
+      "associate director, ai/ml & digital health analytics",
+      "senior associate, data scientist, data surveillance, clinical data and information sciences",
+      "senior associate, data scientist, data surveillance, clinical data and information sciences",
+      "senior associate, data scientist, data surveillance, clinical data and information sciences",
+      "senior machine learning research scientist"
     ]
   },
   "prudential.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "visa.com": {
-    "count": 12,
-    "week_of": "2026-12-14",
+    "count": 4,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "director, ai engineer",
-      "solution architect & ai engineer, visa consulting and analytics (vca) - tech practice",
-      "director, ai engineer",
-      "software engineer - sr. consultant level (10 - 13 years of exp in python, strong genai solution development, azure openai, azure ai foundry, azure ai search)",
-      "director, ai engineer",
-      "full stack software architect (sr. consultant), generative ai",
-      "staff research scientist, intern - phd quantum security, communications, and/or networking",
-      "data scientist, featurespace",
-      "software engineer - sr. consultant level (10+ yrs, ai/ml, java/python, rag)",
-      "sr. sw engineer (3+ yrs, rag, llm, agent, java/pyton)",
-      "manager, product management | ai/ml & generative ai platforms",
-      "product analyst, ai/ml platform"
+      "sr. software engineer ( 3 - 5 years of exp in nodejs, python, react, genai)",
+      "sr. sw engineer ( 3 - 5 years of exp in java, spring boot, microservices, angular / react, genai)",
+      "staff ml engineer - ai runtime services",
+      "data scientist (python, ml scientist, statistical modelling, end to end model development) (3-5 years)"
     ]
   },
   "paypal.com": {
-    "count": 10,
-    "week_of": "2026-12-14",
+    "count": 4,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "staff machine learning engineer",
-      "sr machine learning engineer",
-      "staff machine learning engineer",
-      "sr staff data scientist",
-      "sr machine learning engineer",
-      "staff machine learning engineer",
-      "sr staff data scientist",
-      "sr machine learning engineer",
-      "sr data scientist",
-      "sr data scientist"
+      "data scientist",
+      "data scientist",
+      "staff ml engineer- foundation models for fraud and risk",
+      "staff ml engineer- foundation models for fraud and risk"
     ]
   },
   "apple.com": {
-    "count": 32,
-    "week_of": "2026-12-14",
+    "count": 27,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "machine learning engineer - apple ads",
-      "sr software engineer, genai platform & practice",
-      "ai/ml engineering, retail & marcom engineering",
-      "real-time computer vision architect",
-      "senior machine learning engineer, proactive - ai & runtime systems",
-      "devices hw tools and ai engineer",
-      "apple media products - machine learning engineering manager",
-      "senior machine learning engineer - ads bidding & pacing",
-      "machine learning research engineer, vision- language models",
-      "software development engineer - frameworks & ai/ml, wireless technologies & ecosystems",
-      "mgr, engineering program management, ai platforms & infrastructure",
-      "senior computer vision software engineer - camera technologies & systems",
-      "data scientist, supply chain (emeia) - 11 month",
-      "aiml - machine learning researcher, mid-training for foundation models",
-      "senior machine learning engineer, search & knowledge platform",
-      "aiml - machine learning researcher, mlr",
-      "cibo genai planning and strategy senior manager",
-      "staff machine learning research engineer, ai evaluation platform",
-      "machine learning engineer \u2013 apple ads",
-      "product manager, athena case management platform - applied machine learning",
-      "aiml - machine learning researcher, mlr",
-      "machine learning engineer intern (search) mlpt",
-      "machine learning data scientist - apple pay marketing",
-      "machine learning engineer - advanced analytics, sales & ops engineering",
-      "senior computer vision software engineer \u2014 camera technologies & systems",
-      "ai/ml deployment manager",
-      "privacy-preserving machine learning researcher",
-      "machine learning engineer - proactive",
-      "product manager \u2014 generative ai, ai & data platforms (aidp)",
-      "internship - applied machine learning - developer publications intelligence",
-      "sr. machine learning engineer - apple news",
-      "machine learning engineer - finance data and technology (fdt)"
+      "applied ai engineer - health",
+      "machine learning systems engineer - video computer vision",
+      "machine learning engineer \u2014 siri ai",
+      "senior machine learning engineer - wallet, payments and commerce",
+      "data scientist, apple wallet analytics",
+      "machine learning research engineer, siri agent modeling",
+      "aiml resident - apple foundation model (afm)",
+      "machine learning engineer intern - speech synthesis and audio understanding",
+      "senior software engineer, ai/ml compute platform",
+      "ai developer intern - llm",
+      "aiml - machine learning research",
+      "machine learning data scientist - apple ads",
+      "sr. machine learning engineer, siri global",
+      "senior software engineer, llm test architect - private cloud compute",
+      "aiml - machine learning research",
+      "aiml resident - machine learning research",
+      "aiml - machine learning engineer - foundation model, post-training",
+      "applecare technologies bpr project manager, generative ai",
+      "aiml resident - human centered machine learning",
+      "applecare technologies bpr project manager, generative ai",
+      "research engineer / scientist - training data & evaluation, apple foundation models",
+      "machine learning engineer, global siri",
+      "ai engineer (platform engineering)",
+      "product manager \u2014 developer experience, generative ai",
+      "case management platform product manager - applied machine learning",
+      "ai/ml engineer",
+      "senior software engineer, llm test architect \u2014 private cloud compute"
     ]
   },
   "intel.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "walmart.com": {
-    "count": 6,
-    "week_of": "2026-12-14",
+    "count": 10,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "staff, machine learning engineer",
-      "principal, data scientist",
+      "(usa) distinguished, data scientist - operations research",
+      "(ind) senior, data scientist",
+      "distinguished, data scientist",
+      "data scientist",
+      "sr, data scientist",
+      "sr, data scientist",
       "machine learning engineer",
-      "senior, data scientist",
-      "(usa) principal, data scientist",
-      "(usa) senior, data scientist"
+      "(usa) senior, data scientist",
+      "(ind) distinguished, data scientist",
+      "staff, data scientist"
     ]
   },
   "columbia.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "cornell.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "gatech.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "ufl.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "ameriprise.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "apollo.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "bnymellon.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "blackrock.com": {
-    "count": 1,
-    "week_of": "2026-12-14",
-    "job_keys": [
-      "associate, ai data scientist- private markets"
-    ]
+    "count": 0,
+    "week_of": "2026-12-21",
+    "job_keys": []
   },
   "blackstone.com": {
-    "count": 0,
-    "week_of": "2026-12-14",
-    "job_keys": []
+    "count": 2,
+    "week_of": "2026-12-21",
+    "job_keys": [
+      "blackstone credit & insurance - ai engineer, principal",
+      "blackstone credit & insurance - ai engineer, principal"
+    ]
   },
   "bn.brookfield.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "schwab.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "franklinresources.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "goldmansachs.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "ice.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "jefferies.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "kkr.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "lpl.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "northerntrust.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "raymondjames.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "spglobal.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "statestreet.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "troweprice.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "abbott.com": {
-    "count": 2,
-    "week_of": "2026-12-14",
-    "job_keys": [
-      "senior clinical research scientist",
-      "sr. ai/ml engineer- life sciences"
-    ]
+    "count": 0,
+    "week_of": "2026-12-21",
+    "job_keys": []
   },
   "abbvie.com": {
-    "count": 7,
-    "week_of": "2026-12-14",
+    "count": 6,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "principal data scientist",
-      "staff data scientist",
-      "associate data scientist ii- bioinformatics",
-      "principal research scientist i / senior scientist ii, ai & computational toxicology",
-      "data scientist, forecasting ai/ml",
-      "data scientist, forecasting ai/ml",
-      "senior principal research scientist, pathology"
+      "senior scientist ii / principal research scientist i - analytical r&d",
+      "principal research scientist i, peptide platform lead",
+      "2027 bioinformatics intern - spatial transcriptomics & llm-based spatial-analysis (phd)",
+      "2027 bioinformatics intern - spatial transcriptomics & llm-based spatial-analysis (phd)",
+      "principal research scientist ii, biologics drug product development",
+      "senior research scientist ii, cell/molecular biology"
     ]
   },
   "amgen.com": {
     "count": 1,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": [
-      "data scientist, imaging ai for target discovery"
+      "lead ml platform engineer"
     ]
   },
   "bms.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "cardinalhealth.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "cencora.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "centene.com": {
-    "count": 3,
-    "week_of": "2026-12-14",
+    "count": 2,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "manager, machine learning",
-      "machine learning engineer ii",
-      "machine learning engineer ii"
+      "data scientist iii",
+      "data scientist i"
     ]
   },
   "cigna.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "cvshealth.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "elevancehealth.com": {
-    "count": 1,
-    "week_of": "2026-12-14",
-    "job_keys": [
-      "ai engineer"
-    ]
+    "count": 0,
+    "week_of": "2026-12-21",
+    "job_keys": []
   },
   "gilead.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "hcahealthcare.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "humana.com": {
-    "count": 1,
-    "week_of": "2026-12-14",
-    "job_keys": [
-      "senior ai engineer"
-    ]
+    "count": 0,
+    "week_of": "2026-12-21",
+    "job_keys": []
   },
   "mckesson.com": {
     "count": 3,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": [
-      "sr. ai/ml ops specialist , raib",
-      "sr. data scientist (finance)",
-      "lead ai engineer"
+      "strategic data scientist",
+      "sp\u00e9cialiste en adoption de l\u2019ia g\u00e9n\u00e9rative / genai enablement specialist - everyday ai",
+      "sr. data scientist (leads opt)"
     ]
   },
   "3m.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "boeing.com": {
-    "count": 5,
-    "week_of": "2026-12-14",
-    "job_keys": [
-      "software engineer, machine learning (ml), (associate, experienced, or senior)",
-      "software engineer, machine learning (associate or experienced)",
-      "data scientist",
-      "senior data scientist",
-      "experienced data scientist"
-    ]
+    "count": 0,
+    "week_of": "2026-12-21",
+    "job_keys": []
   },
   "carrier.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "caterpillar.com": {
-    "count": 5,
-    "week_of": "2026-12-14",
+    "count": 4,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "senior data scientist - data quality",
-      "senior data scientist \u2013 data quality",
-      "data scientist - junior",
-      "senior data scientist, gen ai delivery",
-      "data scientist ii"
+      "principal data scientist",
+      "it analyst applications - react ai engineer",
+      "lead physical ai engineer (nvidia newton)",
+      "lead software engineer, genai"
     ]
   },
   "cummins.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "deere.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "eaton.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "emerson.com": {
-    "count": 0,
-    "week_of": "2026-12-14",
-    "job_keys": []
+    "count": 4,
+    "week_of": "2026-12-21",
+    "job_keys": [
+      "senior software & ai engineer",
+      "machine learning engineer intern (holon)",
+      "machine learning engineer intern (holon)",
+      "machine learning engineer intern (holon)"
+    ]
   },
   "gevernova.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "gd.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "ge.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "honeywell.com": {
-    "count": 0,
-    "week_of": "2026-12-14",
-    "job_keys": []
+    "count": 4,
+    "week_of": "2026-12-21",
+    "job_keys": [
+      "intern (master's thesis) (m/w/d) \u2013 generative ai in industrial automation | beckhoff twincat",
+      "intern (master's thesis) (m/w/d) \u2013 generative ai in industrial automation | beckhoff twincat",
+      "senior ai engineer",
+      "senior ai engineer"
+    ]
   },
   "jacobs.com": {
     "count": 7,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": [
-      "principal - ai platform and governance",
-      "principal - ai platform and governance",
-      "principal - ai platform and governance",
-      "principal - ai platform and governance",
-      "principal - ai platform and governance",
-      "principal - ai platform and governance",
-      "principal - ai platform and governance"
+      "principal data scientist \u2013 modelling",
+      "principal data scientist \u2013 modelling",
+      "principal data scientist \u2013 modelling",
+      "principal data scientist \u2013 modelling",
+      "principal data scientist \u2013 modelling",
+      "principal data scientist \u2013 modelling",
+      "principal data scientist \u2013 modelling"
     ]
   },
   "l3harris.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "lockheedmartin.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "paccar.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "parker.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "rtx.com": {
-    "count": 9,
-    "week_of": "2026-12-14",
+    "count": 10,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "senior data scientist - remote us",
-      "data scientist - 1st shift (onsite)",
-      "associate director, data scientist (hybrid)",
-      "lead ai engineer",
-      "senior lead engineer - ai/ml",
-      "associate director, data scientist (hybrid)",
-      "data scientist - 1st shift (onsite)",
-      "associate director, data scientist (hybrid)",
-      "data scientist - 1st shift (onsite)"
+      "networking and machine learning research intern (onsite)",
+      "ai engineer (p2) - ai accelerator",
+      "networking and machine learning research intern (onsite)",
+      "ai engineer (p2) - ai accelerator",
+      "full stack ai platform engineer - ai accelerator",
+      "senior principal ai/ml architect (onsite)",
+      "full stack ai platform engineer - ai accelerator",
+      "full stack ai platform engineer - ai accelerator",
+      "senior principal ai/ml architect (onsite)",
+      "senior principal ai/ml architect (onsite)"
     ]
   },
   "tranetechnologies.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "aig.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "allstate.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "americanexpress.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "bankofamerica.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "berkshirehathaway.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "block.xyz": {
-    "count": 3,
-    "week_of": "2026-12-14",
+    "count": 5,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "staff machine learning modeler, afterpay credit (anz)",
-      "staff machine learning modeler, afterpay credit (anz)",
-      "staff machine learning modeler, afterpay credit (anz)"
+      "senior machine learning modeler, afterpay fraud",
+      "senior machine learning modeler, afterpay fraud",
+      "senior machine learning modeler, afterpay fraud",
+      "senior machine learning modeler, afterpay fraud",
+      "senior machine learning modeler, afterpay fraud"
     ]
   },
   "chubb.com": {
-    "count": 2,
-    "week_of": "2026-12-14",
+    "count": 3,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "business data scientist",
-      "senior/lead ai/ml engineer"
+      "senior ai/ml engineer i",
+      "lead ai/ml engineer",
+      "\u3010tw life\u3011sub-manager, ai engineer"
     ]
   },
   "citigroup.com": {
-    "count": 11,
-    "week_of": "2026-12-14",
+    "count": 25,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "lead ai engineer - senior vice president",
-      "lead ai engineer - senior vice president - citi",
-      "lead ai engineer, vice president",
-      "lead ai engineer \u2014 senior vice president",
-      "forward deployed ai engineer, mortgage, officer",
-      "generative ai and java developer",
-      "global rates, data scientist - financial resource management, vice president",
-      "forward deployed ai engineer, credit, officer",
-      "lead data scientist / vp",
-      "lead full stack ai engineer, vice president",
-      "lead ai engineer - enterprise ai products (svp)"
+      "senior ai engineer, vice president - citi",
+      "senior ai/aml engineer, vice president",
+      "senior fullstack engineer - ai platform, vice president - citi",
+      "senior fullstack engineer - ai platform, vice president",
+      "principal generative ai engineering lead - senior vice president",
+      "senior fullstack engineer \u2013 ai platform, vice president",
+      "senior ai engineer, vice president",
+      "lead applied ai engineer - banking technology, senior vice president",
+      "banamex analista de advanced analytics y machine learning",
+      "senior fx cross border payments and ai engineer (vice president)",
+      "generative ai engineering lead - senior vice president",
+      "lead agentic ai engineer",
+      "generative ai and devops platform lead - senior vice president",
+      "lead applied ai engineer - banking technology, senior vice president - citi",
+      "generative ai and devops platform lead - senior vice president",
+      "senior ai engineer, banking technology \u2013 vice president",
+      "senior ai engineer, vice president - citi",
+      "devops engineer (genai platform)",
+      "agentic ai engineer  - avp",
+      "agentic ai engineer - avp",
+      "agentic ai engineer - avp",
+      "senior lead python ai/ml engineer",
+      "senior ai engineer, vice president",
+      "genai/ml engineer",
+      "fx risk lead java developer + genai"
     ]
   },
   "thehartford.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "mastercard.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "metlife.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "progressive.com": {
-    "count": 3,
-    "week_of": "2026-12-14",
+    "count": 1,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "systems engineer - ai infrastructure",
-      "storage engineer - ai infrastructure",
-      "network engineer - ai infrastructure"
+      "platform engineer | cloud, kubernetes & ai infrastructure"
     ]
   },
   "travelers.com": {
-    "count": 0,
-    "week_of": "2026-12-14",
-    "job_keys": []
+    "count": 5,
+    "week_of": "2026-12-21",
+    "job_keys": [
+      "data engineer i (aws, python, genai)",
+      "data engineer i (aws, python, genai)",
+      "data engineer i (aws, python, genai)",
+      "data engineer i (aws, python, genai)",
+      "data engineer ii, genai"
+    ]
   },
   "usbank.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "wellsfargo.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "abc.xyz": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "broadcom.com": {
-    "count": 0,
-    "week_of": "2026-12-14",
-    "job_keys": []
+    "count": 1,
+    "week_of": "2026-12-21",
+    "job_keys": [
+      "staff machine learning & silicon yield engineer"
+    ]
   },
   "cisco.com": {
-    "count": 23,
-    "week_of": "2026-12-14",
+    "count": 5,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "machine learning engineering technical leader",
-      "senior platform software engineer \u2013 ai/ml & gpu infrastructure",
-      "senior software engineer - ai platform",
-      "ai data scientist technical leader (hybrid)",
-      "software engineer - ai platform",
-      "senior platform software engineer \u2013 ai/ml & gpu infrastructure",
-      "senior software engineer - ai platform",
-      "software engineer - ai platform",
-      "solutions engineer-hyperscale and ai infrastructure",
-      "ai researcher (llm post-training & evaluation)",
-      "solutions engineer-hyperscale and ai infrastructure",
-      "cx ai incubation and agents principal machine learning engineer - global",
-      "machine learning engineer",
-      "machine learning engineer",
-      "ai infrastructure engineer - engineering leader",
-      "ai/ml technical leader - language model inference & ai ops",
-      "ai/ml technical leader - language model inference & ai ops",
-      "ai/ml technical leader - language model inference & ai ops",
-      "engineering manager, ai platform security",
-      "engineering manager, ai platform security",
-      "cx leader, machine learning engineering",
-      "ai infrastructure engineer - engineering leader | golang, kubernete operators | 8 to 15 years",
-      "cx machine learning engineering technical leader (ic)"
+      "distinguished ai engineer (hybrid)",
+      "ai/ml engineering technical leader - cx",
+      "distinguished ai engineer (hybrid)",
+      "distinguished ai engineer (hybrid)",
+      "distinguished ai engineer (hybrid)"
     ]
   },
   "corporate.comcast.com": {
-    "count": 0,
-    "week_of": "2026-12-14",
-    "job_keys": []
+    "count": 2,
+    "week_of": "2026-12-21",
+    "job_keys": [
+      "machine learning engineer-xumo",
+      "data scientist"
+    ]
   },
   "gm.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "netflix.com": {
-    "count": 5,
-    "week_of": "2026-12-14",
+    "count": 4,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "machine learning engineer 5 - content enterprise",
-      "staff/ principal software engineer (l6/l7): ai platform model serving",
-      "machine learning software engineer, l4 - genai engineering, ai strategy and innovation",
-      "machine learning engineer 5 - content enterprise",
-      "machine learning software engineer, l4 - genai engineering, ai strategy and innovation"
+      "principal creative technologist, art direction - games genai",
+      "technical program manager (l6) - ai & genai platform",
+      "technical program manager (l6) - ai & genai platform",
+      "principal creative technologist, art direction - games genai"
     ]
   },
   "qualcomm.com": {
-    "count": 16,
-    "week_of": "2026-12-14",
+    "count": 20,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "fy27 intern - deep learning research internship - embodied ai - canada (4 months)",
-      "machine learning compiler engineer",
-      "genai system integration and testing engineer",
-      "ml engineer",
-      "artificial intelligence for video compression - research scientist",
-      "genai system integration and testing engineer",
-      "machine learning, engineer - model optimization & quantization",
-      "associate data scientist",
-      "gpu architecture & ai/ml engineer | iit or nit freshers | 0\u20133 years",
-      "machine learning, engineer \u2013 model optimization & quantization",
-      "embedded software engineer (c/c++), machine learning",
-      "genai engineer (up to staff level)",
-      "#machine learning engineer - generative ai",
-      "machine learning engineer, staff (model optimization)",
-      "research engineer: on-device genai model adaptation and personalization",
-      "#machine learning engineer \u2013 agentic ai"
+      "fy27 research intern: deep learning & computer vision - 6 months, amsterdam",
+      "fy27 intern - machine learning & embedded systems engineering intern - 6 months, salzburg",
+      "senior ml engineer - biometrics",
+      "machine learning test engineer",
+      "senior camera systems engineer \u2013 machine learning",
+      "fy27 intern - deep learning research internship - canada (4 months)",
+      "machine learning senior engineer - generative ai",
+      "associate engineer \u2013 cad ai/ml",
+      "staff deep learning researcher \u2013 generative world models - qualcomm - amsterdam",
+      "fy27 intern - deep learning researcher internship - 4 months, amsterdam",
+      "pd ai/ml cad engineer, sr lead",
+      "research scientist - neural reasoning",
+      "#software engineer - eda automation and machine learning",
+      "senior ai platform / agentic systems engineer",
+      "senior staff software engineer - ai platform architrect",
+      "#software engineer \u2013 eda automation and machine learning",
+      "rtl feasibility engineer, ai/ml processors",
+      "staff embedded software engineer, machine learning",
+      "research scientist \u2013 neural reasoning",
+      "senior software engineer - ai/ml and agentic systems"
     ]
   },
   "salesforce.com": {
-    "count": 8,
-    "week_of": "2026-12-14",
+    "count": 5,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "data scientist architect (security risk assurance)",
-      "research scientist - salesforce ai research",
-      "data scientist architect (security risk assurance)",
-      "data scientist architect (security risk assurance)",
-      "data scientist - mts",
-      "data scientist architect (security risk assurance)",
-      "research scientist - salesforce ai research",
-      "data scientist - mts"
+      "senior data scientist",
+      "data scientist",
+      "data scientist senior",
+      "senior data scientist",
+      "ai/ml technical architect/senior technical architect"
     ]
   },
   "stellantis.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "tesla.com": {
-    "count": 0,
-    "week_of": "2026-12-14",
-    "job_keys": []
+    "count": 3,
+    "week_of": "2026-12-21",
+    "job_keys": [
+      "internship, computer vision engineer, cell qualification (summer 2027)",
+      "internship, machine learning software engineer, information security (summer 2027)",
+      "internship, software engineer, si ml platform (summer 2027)"
+    ]
   },
   "att.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "bestbuy.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "corporate.charter.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "costco.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "dollargeneral.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "dollartree.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "homedepot.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "kroger.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "lowes.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "paramount.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "pfgc.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "sysco.com": {
-    "count": 3,
-    "week_of": "2026-12-14",
-    "job_keys": [
-      "senior data scientist",
-      "senior data scientist",
-      "senior data scientist"
-    ]
+    "count": 0,
+    "week_of": "2026-12-21",
+    "job_keys": []
   },
   "t-mobile.com": {
-    "count": 4,
-    "week_of": "2026-12-14",
+    "count": 1,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "ai engineer - platforms & agents",
-      "ai engineer  - platforms & agents",
-      "principal data scientist",
-      "ai engineer (m/w/d/x) customer ai"
+      "it-analyst - databricks & ai platform engineering (m/w/d/-) - congstar gmbh"
     ]
   },
   "tjx.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "usfoods.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "verizon.com": {
-    "count": 12,
-    "week_of": "2026-12-14",
+    "count": 6,
+    "week_of": "2026-12-21",
     "job_keys": [
-      "distinguided architect - ai infrastructure solutions",
-      "distinguided architect - ai infrastructure solutions",
-      "distinguished architect - ai infrastructure solutions",
-      "ai engineer - go to market",
-      "counsel - ai infrastructure and strategic transactions",
       "principal forward deployed ai engineer",
-      "principal ai/ml engineer",
-      "distinguished architect - ai infrastructure solutions",
-      "distinguished architect - ai infrastructure solutions",
-      "distinguished architect - ai infrastructure solutions",
-      "associate director - ai/ml engineering",
-      "distinguished architect - ai infrastructure solutions"
+      "senior agentic ai engineer",
+      "forward deployed ai engineer",
+      "principal forward deployed ai engineer",
+      "forward deployed ai engineer",
+      "distinguished agentic ai engineer"
     ]
   },
   "walgreensbootsalliance.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "wbd.com": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "harvard.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "osu.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "psu.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "ucla.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "ucsd.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "ucsf.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "umd.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "umich.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "unc.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "upenn.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "washington.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   },
   "wisc.edu": {
     "count": 0,
-    "week_of": "2026-12-14",
+    "week_of": "2026-12-21",
     "job_keys": []
   }
 }
